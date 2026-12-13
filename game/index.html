@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawnwater Ledger — a fishing day, kept in ink</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="pond-wrap">
+    <canvas id="pond" width="940" height="720"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="catch-card" class="hidden"></div>
+    <div id="hint">Move mouse to aim · hold &amp; release <b>Space</b> or mouse to cast · press again on the bite · hold to reel, ease off when the line sings red</div>
+  </section>
+  <aside id="ledger">
+    <header>
+      <h1>Dawnwater Ledger</h1>
+      <p class="sub">Fill the day's quota before dusk. Every catch is inked in.</p>
+    </header>
+    <div id="hud">
+      <div class="stat"><span class="k">Day</span><span class="v" id="hud-day">1</span></div>
+      <div class="stat"><span class="k">Sun</span><span class="v" id="hud-sun">06:00</span></div>
+      <div class="stat"><span class="k">Coins</span><span class="v" id="hud-coins">0</span></div>
+      <div class="stat"><span class="k">Caught</span><span class="v" id="hud-caught">0</span></div>
+    </div>
+    <div id="quota">
+      <div class="quota-head"><span id="quota-label">Quota 120c</span><span id="quota-num">0 / 120</span></div>
+      <div class="bar"><div id="quota-fill"></div></div>
+    </div>
+    <nav id="tabs">
+      <button id="tab-log" class="tab active" type="button">Catch Log</button>
+      <button id="tab-shop" class="tab" type="button">Tackle Shop</button>
+    </nav>
+    <div id="panel-log"></div>
+    <div id="panel-shop" class="hidden"></div>
+    <footer id="bait-box">
+      <div class="bait-head">Bait <span>(keys 1–4)</span></div>
+      <div id="baits"></div>
+    </footer>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
